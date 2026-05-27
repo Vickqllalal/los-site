@@ -8,44 +8,170 @@
 <style>
 body {
     margin: 0;
-    font-family: Arial;
-    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* MENU */
+header {
     background: #0d47a1;
     color: white;
+    padding: 20px;
 }
 
-.container {
-    padding: 50px;
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-button {
-    background: white;
-    color: #0d47a1;
-    padding: 10px 20px;
-    border: none;
-    border-radius: 10px;
+nav h1 {
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li {
     cursor: pointer;
 }
 
-button:hover {
-    background: #ddd;
+/* HERO */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 40px;
+    background: #1565c0;
+    color: white;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+.hero img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* BOTÃO */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: white;
+    color: #1565c0;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+}
+
+/* COLABORADORES */
+.colaboradores {
+    background: #eeeeee;
+    padding: 40px;
+    text-align: center;
+}
+
+.colaboradores h2 {
+    margin-bottom: 20px;
+}
+
+.nomes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nome {
+    background: #1565c0;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
-    <h1>LOS</h1>
-    <p>Logística de Medicamentos e Vacinas</p>
+<header>
+    <nav>
+        <h1>LOS</h1>
+        <ul>
+            <li>Missão</li>
+            <li>Visão</li>
+            <li>Valores</li>
+        </ul>
+    </nav>
+</header>
 
-    <button onclick="alert('Bem-vindo ao site da LOS!')">
-        Saiba mais
-    </button>
+<section class="hero">
+    <div class="hero-text">
+        <h2>Logística de Medicamentos e Vacinas</h2>
+        <p>Garantimos qualidade, segurança e eficiência em toda a cadeia logística.</p>
 
+        <a href="#" class="btn">Saiba mais</a>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1580281658629-2c8a4b6f6d5b" alt="vacina">
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h3>Qualidade</h3>
+        <p>Alto padrão em todos os processos.</p>
+    </div>
+
+    <div class="card">
+        <h3>Eficiência</h3>
+        <p>Entregas rápidas e seguras.</p>
+    </div>
+
+    <div class="card">
+        <h3>Compromisso</h3>
+        <p>Foco total na saúde.</p>
+    </div>
+</section>
+
+<section class="colaboradores">
     <h2>Colaboradores</h2>
-    <p>Vitória | Kauan | Isabella | Noemi</p>
-</div>
+
+    <div class="nomes">
+        <div class="nome">Vitória</div>
+        <div class="nome">Kauan</div>
+        <div class="nome">Isabella</div>
+        <div class="nome">Noemi</div>
+    </div>
+</section>
 
 </body>
 </html>
